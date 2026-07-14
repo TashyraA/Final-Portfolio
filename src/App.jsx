@@ -5,6 +5,7 @@ import Loader from "./components/Loader";
 import Navbar from "./components/Navbar";
 import Home from "./components/Home";
 import About from "./components/About";
+import Credentials from "./components/Credentials";
 import Skills from "./components/Skills";
 import Projects from "./components/Projects";
 import Contact from "./components/Contact";
@@ -93,6 +94,7 @@ const App = () => {
               </motion.div>
             </div>
             <About />
+            <Credentials />
             <Skills />
             <Projects />
             <Contact />

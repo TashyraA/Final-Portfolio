@@ -116,7 +116,12 @@ const Home = () => {
             <a href="#projects" className="btn primary">
               My Projects
             </a>
-            <a href="#contact" className="btn secondary">
+            <a
+              href="/Tashyra%27s%20Resume.pdf"
+              className="btn secondary"
+              download="Tashyra's Resume.pdf"
+              aria-label="Download Tashyra's resume PDF"
+            >
               Download Resume
             </a>
           </div>
