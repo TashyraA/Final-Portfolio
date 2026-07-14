@@ -1,0 +1,29 @@
+.banner-container {
+  width: 100%;
+  overflow: hidden;
+  background: rgba(255, 122, 223, 0.15);
+  border-top: 1px solid rgba(255, 122, 223, 0.4);
+  border-bottom: 1px solid rgba(255, 122, 223, 0.4);
+  padding: 0.6rem 0;
+  margin-top: 2rem;
+}
+
+.banner-track {
+  white-space: nowrap;
+  animation: scrollBanner 12s linear infinite;
+}
+
+.banner-track p {
+  font-size: 1rem;
+  color: #fdf7ff;
+  letter-spacing: 0.1em;
+}
+
+@keyframes scrollBanner {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
