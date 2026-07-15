@@ -53,36 +53,7 @@ const renderProjectMedia = (project, index) => {
   if (index === 1) {
     return (
       <div className="project-media project-media--game" aria-hidden="true">
-        <div className="project-game">
-          <div className="project-game-glow project-game-glow--one" />
-          <div className="project-game-glow project-game-glow--two" />
-
-          <div className="project-game-target">
-            <span className="project-game-target-line project-game-target-line--h" />
-            <span className="project-game-target-line project-game-target-line--v" />
-            <span className="project-game-target-core" />
-          </div>
-
-          <div className="project-game-controller">
-            <span className="project-game-trigger project-game-trigger--left" />
-            <span className="project-game-trigger project-game-trigger--right" />
-
-            <div className="project-game-body">
-              <span className="project-game-stick project-game-stick--left" />
-              <span className="project-game-stick project-game-stick--right" />
-
-              <span className="project-game-pad project-game-pad--up" />
-              <span className="project-game-pad project-game-pad--down" />
-              <span className="project-game-pad project-game-pad--left" />
-              <span className="project-game-pad project-game-pad--right" />
-
-              <span className="project-game-button project-game-button--one">A</span>
-              <span className="project-game-button project-game-button--two">B</span>
-              <span className="project-game-button project-game-button--three">X</span>
-              <span className="project-game-button project-game-button--four">Y</span>
-            </div>
-          </div>
-        </div>
+        <img className="project-controller-image" src="/controller.jpg" alt="Game controller" />
       </div>
     );
   }

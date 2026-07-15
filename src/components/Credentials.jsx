@@ -68,9 +68,6 @@ const Credentials = () => {
       <div className="section-heading">
         <p className="section-kicker">Credentials</p>
         <h2>Degrees and certificates that back up the work.</h2>
-        <p className="section-text">
-          A quick snapshot of my academic background and any certifications I want to highlight.
-        </p>
       </div>
 
       <div className="credentials-grid credentials-grid--carousel">

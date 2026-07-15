@@ -5,7 +5,7 @@ const Contact = () => {
   return (
     <Section id="contact" className="content-section contact-section">
       <motion.div
-        className="contact-card"
+        className="contact-card contact-card--glow"
         initial={{ opacity: 0, y: 26 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.35 }}
@@ -33,7 +33,7 @@ const Contact = () => {
           <a className="btn primary contact-email-button" href="mailto:tashyra.adams@yahoo.com">
             Email Me
           </a>
-          </div>
+        </div>
       </motion.div>
 
     </Section>

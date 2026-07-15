@@ -1,5 +1,5 @@
 import Section from "./Section";
-import { motion } from "framer-motion";
+import CodeAnimation from "./CodeAnimation";
 
 const skills = [
   {
@@ -58,27 +58,9 @@ const Skills = () => {
       <div className="section-heading">
         <p className="section-kicker">Skills</p>
         <h2>Tools I use to build the full stack end to end.</h2>
-        <p className="section-text">
-          Frontend polish, backend logic, data handling, and the workflow that makes the whole website come together.
-        </p>
       </div>
 
-      <div className="skills-grid">
-        {skills.map((skill, index) => (
-          <motion.div
-            className="skill-card"
-            key={skill.title}
-            initial={{ opacity: 0, y: 24 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.25 }}
-            transition={{ duration: 0.5, delay: index * 0.06 }}
-            whileHover={{ y: -6, scale: 1.015 }}
-          >
-            <p className="card-label">{skill.title}</p>
-            <p>{skill.text}</p>
-          </motion.div>
-        ))}
-      </div>
+      <CodeAnimation entries={skills} />
     </Section>
   );
 };
