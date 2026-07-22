@@ -965,7 +965,7 @@ a {
 
 .credentials-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
 }
 
@@ -1006,10 +1006,8 @@ a {
 }
 
 .credential-carousel-shell {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
-  gap: 0.7rem;
-  align-items: center;
+  position: relative;
+  display: block;
   height: 100%;
 }
 
@@ -1029,18 +1027,22 @@ a {
     0 0 22px rgba(242, 181, 255, 0.16);
   cursor: pointer;
   transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
 }
 
 .credential-carousel-arrow--prev {
-  justify-self: start;
+  left: -0.35rem;
 }
 
 .credential-carousel-arrow--next {
-  justify-self: end;
+  right: -0.35rem;
 }
 
 .credential-carousel-arrow:hover {
-  transform: translateY(-1px) scale(1.04);
+  transform: translateY(-50%) scale(1.04);
   border-color: rgba(242, 181, 255, 0.48);
   box-shadow:
     0 0 0 1px rgba(255, 255, 255, 0.04) inset,
@@ -1057,6 +1059,7 @@ a {
   min-height: 24rem;
   display: flex;
   align-items: stretch;
+  width: 100%;
 }
 
 .credential-card h3 {
@@ -1095,6 +1098,15 @@ a {
   border: 1px solid rgba(167, 177, 210, 0.18);
   background: rgba(8, 10, 16, 0.6);
   box-shadow: 0 16px 32px rgba(0, 0, 0, 0.22);
+}
+
+.credential-certificate-media--wide {
+  width: 100%;
+}
+
+.credential-certificate-media--wide img {
+  width: 100%;
+  max-width: none;
 }
 
 .credential-certificate-media--placeholder {
@@ -2488,12 +2500,20 @@ a {
   }
 
   .credential-carousel-shell {
+    display: grid;
     grid-template-columns: 1fr;
+    gap: 0.7rem;
   }
 
   .credential-carousel-arrow--prev,
   .credential-carousel-arrow--next {
+    position: static;
+    transform: none;
     justify-self: center;
+  }
+
+  .credential-carousel-arrow:hover {
+    transform: scale(1.04);
   }
 
   .credential-carousel-stage {

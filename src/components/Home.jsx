@@ -6,64 +6,58 @@ const titleText = "Hello, Welcome to my portfolio.";
 
 const chatPrompts = [
   {
-    label: "What do you build?",
-    user: "What do you build?",
+    label: "What kind of developer are you?",
+    user: "What kind of developer are you?",
     reply:
-      "I build interactive, animated websites and full-stack applications that blend creativity with functionality. My projects focus on smooth motion transitions, responsive layouts, and futuristic design elements."
+      "I’m a results-driven junior web developer with a strong foundation in JavaScript, React, HTML, CSS, and API integration. I enjoy building responsive, user-friendly interfaces and full-stack applications that solve real problems."
   },
   {
-    label: "What is your style?",
-    user: "What is your style?",
+    label: "What technologies do you work with?",
+    user: "What technologies do you work with?",
     reply:
-      "I call it “Soft Neon Princess Futurism” — a mix of glowing accents, elegant typography, and animated visuals that feel alive. It’s feminine, modern, and tech-forward."
+      "I work with React, JavaScript, Node.js, Express, Git/GitHub, REST APIs, SQL, and MongoDB. I also have experience with UI design, responsive layouts, and modern front-end development practices."
   },
   {
-    label: "What stack do you use?",
-    user: "What stack do you use?",
+    label: "What projects have you built?",
+    user: "What projects have you built?",
     reply:
-      "My main stack is MERN — MongoDB, Express, React, and Node.js. I also use Python for backend logic and Unreal Engine for game development projects."
+      "I’ve built full-stack applications, responsive websites, interactive UI components, and map-based interfaces using React and MapLibre. I also create animated, aesthetic-forward portfolio designs and support real-world client projects."
   },
   {
-    label: "Do you handle backend work?",
-    user: "Do you handle backend work?",
+    label: "What’s your strongest technical skill?",
+    user: "What’s your strongest technical skill?",
     reply:
-      "Absolutely. I design RESTful APIs, manage databases, and implement authentication systems. I enjoy making sure the backend runs as smoothly as the front-end looks."
+      "My strongest skill is front-end development with React — building clean, accessible, and responsive interfaces with modern JavaScript and component-based architecture."
   },
   {
-    label: "Why work with you?",
-    user: "Why work with you?",
+    label: "What did you study at SNHU?",
+    user: "What did you study at SNHU?",
     reply:
-      "I’m methodical, collaborative, and authenticity-driven. I combine technical precision with creative flair to deliver experiences that feel personal and purposeful."
+      "I earned my Bachelor’s degree in Computer Science from SNHU, completing coursework in Full-Stack Development I & II, Software Development Lifecycle, and the Computer Science Capstone."
   },
   {
-    label: "What’s your background?",
-    user: "What’s your background?",
+    label: "What kind of role are you looking for?",
+    user: "What kind of role are you looking for?",
     reply:
-      "I recently graduated from SNHU with a Bachelor’s in Computer Science. My capstone focused on full-stack development and software engineering best practices."
+      "I’m open to front-end, full-stack, or junior software engineering roles where I can grow, contribute, and continue developing my skills in modern web development."
   },
   {
-    label: "What are your goals?",
-    user: "What are your goals?",
+    label: "What makes you different from other junior developers?",
+    user: "What makes you different from other junior developers?",
     reply:
-      "I’m building a career in web development and aiming to join a creative tech team where I can grow, innovate, and eventually lead design-driven projects."
+      "I combine technical skill with real-world experience, including supporting patient-facing scheduling tools, multi-system workflows, CRM troubleshooting, and client-focused web projects. I’m detail-oriented, fast-learning, and committed to building polished digital experiences."
   },
   {
-    label: "Can you integrate AI?",
-    user: "Can you integrate AI?",
+    label: "What tools do you use daily?",
+    user: "What tools do you use daily?",
     reply:
-      "Yes! I can integrate AI APIs for chatbots, image recognition, or automation workflows — like the one you’re chatting with right now."
+      "I regularly use VS Code, Git/GitHub, React, Node.js, MapLibre, Figma, and Linux. I also work with cloud fundamentals, debugging tools, and modern development workflows."
   },
   {
     label: "What inspires your work?",
     user: "What inspires your work?",
     reply:
-      "I’m inspired by futuristic design, gaming aesthetics, and the idea of technology as art. I love turning code into something visually expressive."
-  },
-  {
-    label: "How do you approach UX design?",
-    user: "How do you approach UX design?",
-    reply:
-      "I start with empathy — understanding how users think and move through a site. Then I design intuitive flows that feel effortless and visually engaging."
+      "I’m inspired by clean UI design, modern web technologies, and the idea of making digital experiences feel intuitive and alive. I enjoy blending creativity with technical precision."
   }
 ];
 
@@ -117,9 +111,9 @@ const Home = () => {
               My Projects
             </a>
             <a
-              href="/Tashyra%27s%20Resume.pdf"
+              href="/Tashyra%20Adams%20-%20Resume.pdf"
               className="btn secondary"
-              download="Tashyra's Resume.pdf"
+              download="Tashyra Adams - Resume.pdf"
               aria-label="Download Tashyra's resume PDF"
             >
               Download Resume
