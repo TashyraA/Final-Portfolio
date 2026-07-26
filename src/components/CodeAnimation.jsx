@@ -106,7 +106,6 @@ const CodeAnimation = ({ entries = [] }) => {
           <div className="code-editor-meta">
             <span className="code-editor-pill">typed build</span>
             <span className="code-editor-pill">state: {buildState}</span>
-            <span className="code-editor-pill">motion-driven</span>
           </div>
 
           <div className="code-rail" aria-hidden="true">
@@ -128,10 +127,6 @@ const CodeAnimation = ({ entries = [] }) => {
             );
           })}
 
-          <div className="code-footer" aria-hidden="true">
-            <span>scanning modules</span>
-            <span>deploy-ready story</span>
-          </div>
         </div>
       </div>
     </motion.section>

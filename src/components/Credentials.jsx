@@ -132,7 +132,7 @@ const CarouselCard = ({
           onClick={onPrevious}
           aria-label={previousLabel}
         >
-          <FaChevronLeft />
+          <FaChevronRight />
         </button>
 
         <div className="credential-carousel-stage">
@@ -168,7 +168,7 @@ const CarouselCard = ({
           onClick={onNext}
           aria-label={nextLabel}
         >
-          <FaChevronRight />
+          <FaChevronLeft />
         </button>
       </div>
     </motion.article>
