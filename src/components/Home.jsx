@@ -111,9 +111,9 @@ const Home = () => {
               My Projects
             </a>
             <a
-              href="/Tashyra%20Adams%20-%20Resume.pdf"
+              href="/Tashyra%20Adams_Resume.pdf"
               className="btn secondary"
-              download="Tashyra Adams - Resume.pdf"
+              download="Tashyra Adams_Resume.pdf"
               aria-label="Download Tashyra's resume PDF"
             >
               Download Resume
