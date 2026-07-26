@@ -252,6 +252,14 @@ a {
   align-items: center;
 }
 
+.hero-shell > *,
+.about-grid > *,
+.about-carousel-body > *,
+.project-card--carousel > *,
+.contact-card > * {
+  min-width: 0;
+}
+
 .hero-copy,
 .hero-panel,
 .contact-card,
@@ -814,11 +822,13 @@ a {
 .about-copy {
   display: grid;
   gap: 1rem;
+  min-width: 0;
 }
 
 .about-carousel {
   display: grid;
   gap: 1rem;
+  min-width: 0;
 }
 
 .about-carousel-body {
@@ -826,6 +836,7 @@ a {
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: start;
   gap: 1rem;
+  min-width: 0;
 }
 
 .about-carousel-header {
@@ -876,6 +887,7 @@ a {
   padding-top: 0.2rem;
   overflow: hidden;
   perspective: 2200px;
+  min-width: 0;
 }
 
 .about-carousel-stage .about-card {
@@ -888,6 +900,7 @@ a {
 .about-card {
   display: grid;
   gap: 0.8rem;
+  min-width: 0;
 }
 
 .about-card h3 {
@@ -2427,6 +2440,15 @@ a {
     padding-top: 5.5rem;
   }
 
+  .navbar {
+    padding: 0.75rem 0.9rem;
+  }
+
+  .navbar-links {
+    justify-content: center;
+    gap: 0.65rem 0.9rem;
+  }
+
   .hero-section {
     min-height: auto;
     padding-top: 1rem;
@@ -2487,12 +2509,13 @@ a {
 
   .about-carousel-progress,
   .about-carousel-arrow {
-    width: 100%;
+    width: min(100%, 12rem);
     justify-content: center;
   }
 
   .about-carousel-arrow {
     min-height: 3rem;
+    justify-self: center;
   }
 
   .about-carousel-stage {
