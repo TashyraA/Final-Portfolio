@@ -14,9 +14,9 @@ const Contact = () => {
       >
         <div className="contact-copy">
           <p className="section-kicker">Contact</p>
-          <h2>Lets Get Connected</h2>
+          <h2>Let&apos;s Build Something Together</h2>
           <p className="section-text">
-            I&apos;m open to junior roles, freelance projects, and collaborations that need a sharp front-end finish.
+            I&apos;m open to remote technology opportunities, freelance projects, and meaningful collaborations. Whether it&apos;s developing full-stack applications, solving technical challenges, or bringing a business idea to life, I&apos;m passionate about creating solutions that make a real impact.
           </p>
 
           <div className="contact-points">
