@@ -279,8 +279,6 @@ const CarouselCard = ({
         </div>
       </div>
 
-      {/* CAROUSEL COUNTER */}
-
       <div
         style={{
           display: "flex",
@@ -303,8 +301,6 @@ const CarouselCard = ({
           {activeIndex + 1} / {items.length}
         </span>
       </div>
-
-      {/* CAROUSEL */}
 
       <div
         className="credential-carousel-shell"
@@ -404,8 +400,6 @@ const CarouselCard = ({
           <FaChevronRight aria-hidden="true" />
         </button>
       </div>
-
-      {/* CAROUSEL NAVIGATION DOTS */}
 
       <div
         className="credential-carousel-pagination"
@@ -535,8 +529,6 @@ const Credentials = () => {
       id="credentials"
       className="content-section"
     >
-      {/* SECTION HEADING */}
-
       <div className="section-heading">
         <p className="section-kicker">
           Education & Credentials
@@ -561,8 +553,6 @@ const Credentials = () => {
           real-world technology solutions.
         </p>
       </div>
-
-      {/* ACADEMIC ACHIEVEMENT SUMMARY */}
 
       <motion.div
         className="credential-stats"
@@ -627,11 +617,7 @@ const Credentials = () => {
         ))}
       </motion.div>
 
-      {/* CREDENTIAL CARDS */}
-
       <div className="credentials-grid credentials-grid--carousel">
-        {/* EDUCATION */}
-
         <motion.article
           className="section-card credential-card"
           initial={
@@ -785,8 +771,6 @@ const Credentials = () => {
           </div>
         </motion.article>
 
-        {/* HARVARD CS50 CERTIFICATES */}
-
         <CarouselCard
           icon={FaAward}
           label="Continuing Education"
@@ -799,8 +783,6 @@ const Credentials = () => {
           previousLabel="Show previous certificate"
           nextLabel="Show next certificate"
         />
-
-        {/* ACADEMIC HONORS */}
 
         <CarouselCard
           icon={FaMedal}

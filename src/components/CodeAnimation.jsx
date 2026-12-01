@@ -216,8 +216,6 @@ const CodeAnimation = ({ entries = [] }) => {
           aria-hidden="true"
         />
 
-        {/* TERMINAL HEADER */}
-
         <div className="code-header">
           <div>
             <div
@@ -243,8 +241,6 @@ const CodeAnimation = ({ entries = [] }) => {
             <span>{buildState}</span>
           </div>
         </div>
-
-        {/* VIEW CONTROLS */}
 
         <div
           className="code-view-controls"
@@ -301,8 +297,6 @@ const CodeAnimation = ({ entries = [] }) => {
           )}
         </div>
 
-        {/* ANIMATED CODE VIEW */}
-
         {viewMode === "code" && (
           <div
             className="code-editor code-editor--solo"
@@ -326,8 +320,6 @@ const CodeAnimation = ({ entries = [] }) => {
               </span>
             </div>
 
-            {/* ANIMATION PROGRESS */}
-
             <div
               className="code-rail"
               role="progressbar"
@@ -343,8 +335,6 @@ const CodeAnimation = ({ entries = [] }) => {
                 }}
               />
             </div>
-
-            {/* ANIMATION CONTROLS */}
 
             <div
               className="code-animation-controls"
@@ -391,8 +381,6 @@ const CodeAnimation = ({ entries = [] }) => {
                 </button>
               )}
             </div>
-
-            {/* CODE LINES */}
 
             <div
               className="code-output"
@@ -446,8 +434,6 @@ const CodeAnimation = ({ entries = [] }) => {
               })}
             </div>
 
-            {/* COMPLETION MESSAGE */}
-
             {isComplete && (
               <div
                 role="status"
@@ -472,8 +458,6 @@ const CodeAnimation = ({ entries = [] }) => {
             )}
           </div>
         )}
-
-        {/* SEARCHABLE SKILLS VIEW */}
 
         {viewMode === "skills" && (
           <div
@@ -640,8 +624,6 @@ const CodeAnimation = ({ entries = [] }) => {
             )}
           </div>
         )}
-
-        {/* TERMINAL FOOTER */}
 
         <div
           className="code-showcase-footer"

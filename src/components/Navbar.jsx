@@ -50,8 +50,6 @@ const Navbar = () => {
 
   const prefersReducedMotion = useReducedMotion();
 
-  // CLOSE MOBILE MENU ON DESKTOP
-
   useEffect(() => {
     const handleResize = () => {
       if (window.innerWidth > 980) {
@@ -67,8 +65,6 @@ const Navbar = () => {
       window.removeEventListener("resize", handleResize);
     };
   }, []);
-
-  // CLOSE MENUS WHEN CLICKING OUTSIDE
 
   useEffect(() => {
     if (!menuOpen && !resumeOpen) {
@@ -132,8 +128,6 @@ const Navbar = () => {
       );
     };
   }, [menuOpen, resumeOpen]);
-
-  // TRACK THE CURRENTLY VISIBLE SECTION
 
   useEffect(() => {
     let frameId = null;
@@ -200,8 +194,6 @@ const Navbar = () => {
     };
   }, []);
 
-  // NAVIGATION HANDLERS
-
   const closeMenu = () => {
     setMenuOpen(false);
     setResumeOpen(false);
@@ -248,8 +240,6 @@ const Navbar = () => {
         duration: prefersReducedMotion ? 0 : 0.6
       }}
     >
-      {/* BRAND LOGO */}
-
       <a
         className="logo"
         href="#home"
@@ -258,8 +248,6 @@ const Navbar = () => {
       >
         Tashyra.IO
       </a>
-
-      {/* MOBILE MENU TOGGLE */}
 
       <button
         ref={toggleRef}
@@ -278,8 +266,6 @@ const Navbar = () => {
         <span aria-hidden="true" />
         <span aria-hidden="true" />
       </button>
-
-      {/* NAVIGATION LINKS */}
 
       <div
         id="primary-navigation"
@@ -311,8 +297,6 @@ const Navbar = () => {
             </a>
           );
         })}
-
-        {/* RESUME DOWNLOAD DROPDOWN */}
 
         <details
           ref={resumeRef}

@@ -3,8 +3,6 @@ import Section from "./Section";
 import CodeAnimation from "./CodeAnimation";
 
 const skills = [
-  // PROGRAMMING LANGUAGES
-
   {
     title: "JavaScript (ES6+)",
     text: "Modern application logic, asynchronous programming, interactive interfaces, and reusable functionality."
@@ -29,8 +27,6 @@ const skills = [
     title: "Bash",
     text: "Command-line workflows, shell scripting, file management, and automation fundamentals."
   },
-
-  // FRONT-END DEVELOPMENT
 
   {
     title: "React",
@@ -77,8 +73,6 @@ const skills = [
     text: "Interactive mapping interfaces, geospatial visualization, and map-based application integrations."
   },
 
-  // BACKEND DEVELOPMENT
-
   {
     title: "Node.js",
     text: "Server-side JavaScript, backend application logic, asynchronous operations, and API development."
@@ -108,8 +102,6 @@ const skills = [
     text: "Building and connecting responsive interfaces, backend services, databases, and production infrastructure."
   },
 
-  // DATABASES & DATA MANAGEMENT
-
   {
     title: "PostgreSQL",
     text: "Relational database integration, structured data storage, application queries, and business workflow management."
@@ -135,8 +127,6 @@ const skills = [
     text: "Creating, retrieving, updating, and deleting application records through backend services and databases."
   },
 
-  // BUSINESS SYSTEMS & INTEGRATIONS
-
   {
     title: "Stripe Payment Integration",
     text: "Integrating hosted checkout, deposit and balance payments, payment verification, and webhook-driven payment workflows."
@@ -161,8 +151,6 @@ const skills = [
     title: "Search Engine Optimization (SEO)",
     text: "On-page SEO fundamentals, semantic content structure, metadata, and search-friendly website development."
   },
-
-  // SOFTWARE ENGINEERING
 
   {
     title: "Object-Oriented Programming (OOP)",
@@ -200,8 +188,6 @@ const skills = [
     title: "Technical Documentation",
     text: "Documenting application functionality, implementation decisions, development workflows, and troubleshooting procedures."
   },
-
-  // DEVELOPMENT TOOLS & DEPLOYMENT
 
   {
     title: "Git & GitHub",
@@ -256,8 +242,6 @@ const skills = [
     text: "Processes, memory, file systems, permissions, and foundational systems concepts."
   },
 
-  // GAME DEVELOPMENT
-
   {
     title: "Unreal Engine",
     text: "Academic game development, interactive environments, player mechanics, and real-time application logic."
@@ -266,8 +250,6 @@ const skills = [
     title: "Blueprint Visual Scripting",
     text: "Gameplay logic, event-driven mechanics, collision detection, and interactive system development."
   },
-
-  // TECHNICAL SUPPORT & BUSINESS OPERATIONS
 
   {
     title: "Technical Troubleshooting",

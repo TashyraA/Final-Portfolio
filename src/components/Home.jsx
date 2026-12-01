@@ -207,8 +207,6 @@ const Home = () => {
             experience to build meaningful digital solutions.
           </p>
 
-          {/* HERO ACTION BUTTONS */}
-
           <div className="hero-actions">
             <a href="#projects" className="btn primary">
               Explore My Work

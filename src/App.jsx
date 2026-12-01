@@ -107,8 +107,6 @@ const App = () => {
   return (
     <div className="app">
 
-      {/* SCROLL PROGRESS */}
-
       {loaded && (
         <motion.div
           className="scroll-progress"
@@ -121,14 +119,10 @@ const App = () => {
         />
       )}
 
-      {/* LOADING SCREEN */}
-
       {!loaded && <Loader />}
 
       {loaded && (
         <>
-
-          {/* ACCESSIBILITY */}
 
           <a
             className="skip-to-content"
@@ -136,8 +130,6 @@ const App = () => {
           >
             Skip to main content
           </a>
-
-          {/* ANIMATED BACKGROUND */}
 
           <div
             className="page-backdrop"
@@ -167,11 +159,7 @@ const App = () => {
             <span className="page-grid" />
           </div>
 
-          {/* NAVIGATION */}
-
           <Navbar />
-
-          {/* SOCIAL MEDIA RAIL */}
 
           <aside
             className="social-rail"
@@ -228,19 +216,13 @@ const App = () => {
             })}
           </aside>
 
-          {/* MAIN PORTFOLIO CONTENT */}
-
           <main
             id="main-content"
             className="page-sections"
             tabIndex={-1}
           >
 
-            {/* HOME */}
-
             <Home />
-
-            {/* PROFESSIONAL KEYWORD BANNER */}
 
             <div
               className="word-banner"
@@ -311,28 +293,16 @@ const App = () => {
               </div>
             )}
 
-            {/* ABOUT ME */}
-
             <About />
-
-            {/* PROFESSIONAL & PERSONAL PROJECTS */}
 
             <Projects />
 
-            {/* TECHNICAL & PROFESSIONAL SKILLS */}
-
             <Skills />
-
-            {/* EDUCATION & CERTIFICATIONS */}
 
             <Credentials />
 
-            {/* CONTACT */}
-
             <Contact />
           </main>
-
-          {/* PORTFOLIO FOOTER */}
 
           <footer
             className="portfolio-footer"

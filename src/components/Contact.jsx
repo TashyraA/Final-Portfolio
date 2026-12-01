@@ -231,8 +231,6 @@ const Contact = () => {
       >
         <div className="contact-copy">
 
-          {/* INTRODUCTION */}
-
           <p className="section-kicker">
             Contact
           </p>
@@ -249,8 +247,6 @@ const Contact = () => {
             idea to life, I&apos;m passionate about creating
             solutions that make a real impact.
           </p>
-
-          {/* AVAILABILITY */}
 
           <div
             className="contact-availability"
@@ -285,8 +281,6 @@ const Contact = () => {
             Open to Remote Opportunities & Freelance Projects
           </div>
 
-          {/* OPPORTUNITY CARDS */}
-
           <div
             className="contact-opportunities"
             style={{
@@ -304,8 +298,6 @@ const Contact = () => {
               />
             ))}
           </div>
-
-          {/* CONTACT INFORMATION */}
 
           <div className="contact-points">
             <div className="contact-point">
@@ -339,8 +331,6 @@ const Contact = () => {
             </div>
           </div>
 
-          {/* DIRECT EMAIL */}
-
           <div
             className="contact-direct"
             style={{
@@ -356,8 +346,6 @@ const Contact = () => {
             >
               CONNECT WITH ME
             </p>
-
-            {/* EMAIL & SOCIAL LINKS */}
 
             <div
               className="contact-actions"
@@ -414,8 +402,6 @@ const Contact = () => {
               })}
             </div>
           </div>
-
-          {/* CLOSING MESSAGE */}
 
           <p
             className="contact-closing"
