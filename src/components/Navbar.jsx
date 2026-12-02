@@ -21,8 +21,8 @@ const resumeLinks = [
   {
     label: "Software Development",
     description: "Software engineering and web development",
-    href: "/Tashyra%20Adams_Resume.pdf",
-    filename: "Tashyra Adams_Resume.pdf"
+    href: "/Software_Development.pdf",
+    filename: "Software_Development.pdf"
   },
   {
     label: "Technical Support & Implementation",
